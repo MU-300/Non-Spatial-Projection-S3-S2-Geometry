@@ -35,6 +35,8 @@ $$\|xy\| = \|x\|\|y\| \implies \text{Closed Rotational Spheres} \in \{S^0,\ S^1,
 
 ## 2. Layer 0–1: Affine $\tilde{E}_8$ ( $K=0$ ) & $S^7$ as the Primary Drive Source / 全体包含母体（ $K=0$ ）と駆動源としての $S^7$
 
+![Layer 0-1: Drive Source S7 & Affine E8 Animation](s7_drive_source_animation.gif)
+
 Why cannot $S^3$ drive itself indefinitely? Because quaternion multiplication on $S^3$ is strictly **associative** ( $(ab)c = a(bc)$ ), locking $S^3$ into a passive, self-contained crystalline gear. To initiate and sustain rotation without external metric forces, the system requires $S^7$ (unit octonions) embedded within the **affine $\tilde{E}_8$ lattice** :
 
 なぜ $S^3$ 単体では自走する駆動源になれないのか。 $S^3$ 上の四元数乗法は厳密に **結合的** （ $(ab)c = a(bc)$ ）であるため、それ単体では静的な「閉じた結晶歯車」としてロックされてしまう。外部からの計量的な力を仮定せずに回転を起動・維持するためには、 **アフィン $\tilde{E}_8$** に包含された $S^7$ （単位八元数）が駆動エンジンとして不可欠となる。
@@ -64,6 +66,8 @@ Why cannot $S^3$ drive itself indefinitely? Because quaternion multiplication on
 
 ## 3. Layer 2: $S^3$ as the Associative Crystalline Gear / 結晶歯車としての $S^3$
 
+![Layer 2: Associative Crystalline Gear S3 Animation](s3_crystalline_gear_animation.gif)
+
 Receiving rotational torque from $S^7$ , **$S^3$ (unit quaternions $\mathbb{H}$ )** serves as the **highest-dimensional associative sphere** where rotational order is strictly preserved:
 
 $S^7$ から駆動トルクを受け取る **$S^3$ （単位四元数 $\mathbb{H}$ ）** は、回転の順序が厳密に保たれる**最大次元の結合的超球面**として機能する。
@@ -75,6 +79,8 @@ $S^7$ から駆動トルクを受け取る **$S^3$ （単位四元数 $\mathbb{H
 ---
 
 ## 4. Layer 3: Why We Perceive 3D Space & $S^2$ as the Observer's Seat / なぜ3次元と認識するのか（観測者の座としての $S^2$ ）
+
+![Layer 3: Observer's Seat S2 & 2+1=3D Rendering Animation](s2_observer_seat_animation.gif)
 
 If reality is confined to $S^7$ and $S^3$ , why do humans perceive a "three-dimensional space" with width, height, and depth?
 
