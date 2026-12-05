@@ -19,16 +19,15 @@ In this paper, we strictly eliminate naive spatial realism—the assumption that
 ![Non-Spatial Ontology of Projection: S7 to S3 to S2 Pipeline](s7_s3_s2_projection_pipeline.png)
 
 ---
-
 ## 1. Eliminating Naive Spatial Realism & Hurwitz Closure / 空間的実在の排除とフルヴィッツの閉包
 
-Human intuition tends to visualize 3D, 8D ( $E_8$ ), or 11D theories as extended Euclidean rooms ( $\mathbb{R}^n$ ). By applying **norm normalization** ( $\mathbb{H}^\times / \mathbb{R}_{>0} \cong S^3$ , $\mathbb{O}^\times / \mathbb{R}_{>0} \cong S^7$ ), spatial distance and scale are quotiented out at the outset. What remains is purely angular phase geometry on compact unit spheres.
+Human intuition tends to visualize 3D, 8D ( $E_8$ ), or 11D theories as extended Euclidean rooms ( $\mathbb{R}^n$ ). By applying **norm normalization** ( $\mathbb{H}^\times / \mathbb{R}_{\gt 0} \cong S^3$ , $\mathbb{O}^\times / \mathbb{R}_{\gt 0} \cong S^7$ ), spatial distance and scale are quotiented out at the outset. What remains is purely angular phase geometry on compact unit spheres.
 
-「3次元」「8次元（ $E_8$ ）」「11次元」といった表現は、縦・横・高さの部屋が増えた広大なユークリッド空間（ $\mathbb{R}^n$ ）を連想させる。しかし、**ノルム正規化**（スケール・距離の商操作）を公理として最初に適用することで、無限の空間的実在は完全に消去され、単位超球面上の純粋な位相角度の幾何学のみが残る。
+「3次元」「8次元（ $E_8$ ）」「11次元」といった表現は、縦・横・高さの部屋が増えた広大なユークリッド空間（ $\mathbb{R}^n$ ）を連想させる。しかし、 **ノルム正規化** （スケール・距離の商操作）を公理として最初に適用することで、無限の空間的実在は完全に消去され、単位超球面上の純粋な位相角度の幾何学のみが残る。
 
 **Hurwitz's theorem (1898)** proves that norm-preserving division algebras exist solely in dimensions $1, 2, 4,$ and $8$ ( $\mathbb{R}, \mathbb{C}, \mathbb{H}, \mathbb{O}$ ), confining closed rotational multiplication exclusively to unit spheres $S^0, S^1, S^3,$ and $S^7$ :
 
-**フルヴィッツの定理（1898年）**は、零因子を持たずノルム（回転の保存則）を保ったまま掛け算が閉じる代数が $1, 2, 4, 8$ 次元（ $\mathbb{R}, \mathbb{C}, \mathbb{H}, \mathbb{O}$ ）に限られることを示しており、閉じた回転幾何学の舞台を単位球面 $S^0, S^1, S^3, S^7$ のみに限定する。
+**フルヴィッツの定理（1898年）** は、零因子を持たずノルム（回転の保存則）を保ったまま掛け算が閉じる代数が $1, 2, 4, 8$ 次元（ $\mathbb{R}, \mathbb{C}, \mathbb{H}, \mathbb{O}$ ）に限られることを示しており、閉じた回転幾何学の舞台を単位球面 $S^0, S^1, S^3, S^7$ のみに限定する。
 
 $$\|xy\| = \|x\|\|y\| \implies \text{Closed Rotational Spheres} \in \{S^0,\ S^1,\ S^3,\ S^7\}$$
 
@@ -36,13 +35,22 @@ $$\|xy\| = \|x\|\|y\| \implies \text{Closed Rotational Spheres} \in \{S^0,\ S^1,
 
 ## 2. Layer 0–1: Affine $\tilde{E}_8$ ( $K=0$ ) & $S^7$ as the Primary Drive Source / 全体包含母体（ $K=0$ ）と駆動源としての $S^7$
 
-Why cannot $S^3$ drive itself indefinitely? Because quaternion multiplication on $S^3$ is strictly **associative** ( $(ab)c = a(bc)$ ), locking $S^3$ into a passive, self-contained crystalline gear. To initiate and sustain rotation without external metric forces, the system requires $S^7$ (unit octonions) embedded within the **affine $\tilde{E}_8$ lattice**:
+Why cannot $S^3$ drive itself indefinitely? Because quaternion multiplication on $S^3$ is strictly **associative** ( $(ab)c = a(bc)$ ), locking $S^3$ into a passive, self-contained crystalline gear. To initiate and sustain rotation without external metric forces, the system requires $S^7$ (unit octonions) embedded within the **affine $\tilde{E}_8$ lattice** :
 
-なぜ $S^3$ 単体では自走する駆動源になれないのか。 $S^3$ 上の四元数乗法は厳密に**結合的**（ $(ab)c = a(bc)$ ）であるため、それ単体では静的な「閉じた結晶歯車」としてロックされてしまう。外部からの計量的な力を仮定せずに回転を起動・維持するためには、**アフィン $\tilde{E}_8$** に包含された $S^7$ （単位八元数）が駆動エンジンとして不可欠となる。
+なぜ $S^3$ 単体では自走する駆動源になれないのか。 $S^3$ 上の四元数乗法は厳密に **結合的** （ $(ab)c = a(bc)$ ）であるため、それ単体では静的な「閉じた結晶歯車」としてロックされてしまう。外部からの計量的な力を仮定せずに回転を起動・維持するためには、 **アフィン $\tilde{E}_8$** に包含された $S^7$ （単位八元数）が駆動エンジンとして不可欠となる。
 
 1. **Affine $\tilde{E}_8$ ( $K = 0$ ) as the All-Encompassing Matrix / 全体を包含する平坦母体（ $K=0$ ）:**  
-   The 240 minimal roots of finite $E_8$ on $S^7$ ( $K > 0$ ) expand by lattice translation and torus compactification ( $T^8 = \mathbb{R}^8 / \Lambda_{E_8}$ ) into the **affine $\tilde{E}_8$** matrix. Having a zero eigenvalue in its Gram matrix, affine $\tilde{E}_8$ has **zero curvature ( $K = 0$ )**—neither collapsing like $K > 0$ nor diverging like $K < 0$ —acting as the frictionless universal reservoir that contains all 4D symmetries ( $H_4, F_4, D_4$ ) simultaneously.  
-   $S^7$ 上の閉じた有限 $E_8$ （240単元・ $K > 0$ ）が並進展開し、8次元トーラス（ $T^8 = \mathbb{R}^8 / \Lambda_{E_8}$ ）へと再閉包された構造が**アフィン $\tilde{E}_8$** である。グラム行列に固有値 $0$ を持つため曲率は完全に相殺された **$K = 0$ （平坦・無摩擦）** となり、収縮も発散もせずにすべての4次元対称性（ $H_4, F_4, D_4$ ）を漏れなく包含する母体の海となる。
+   The 240 minimal roots of finite $E_8$ on $S^7$ ( $K \gt 0$ ) expand by lattice translation and torus compactification ( $T^8 = \mathbb{R}^8 / \Lambda_{E8}$ ) into the affine $\tilde{E}_8$ matrix. Having a zero eigenvalue in its Gram matrix, affine $\tilde{E}_8$ has **zero curvature** ( $K = 0$ )—neither collapsing like $K \gt 0$ nor diverging like $K \lt 0$ —acting as the frictionless universal reservoir that contains all 4D symmetries ( $H_4, F_4, D_4$ ) simultaneously.  
+   $S^7$ 上の閉じた有限 $E_8$ （240単元・ $K \gt 0$ ）が並進展開し、8次元トーラス（ $T^8 = \mathbb{R}^8 / \Lambda_{E8}$ ）へと再閉包された構造が **アフィン $\tilde{E}_8$** である。グラム行列に固有値 $0$ を持つため曲率は完全に相殺された **$K = 0$ （平坦・無摩擦）** となり、収縮も発散もせずにすべての4次元対称性（ $H_4, F_4, D_4$ ）を漏れなく包含する母体の海となる。
+
+2. **Octonionic Non-Associativity as Rotational Torque / 非結合子が生む回転トルク:**  
+   On $S^7$ , multiplication violates associativity ( $[a, b, c] = (ab)c - a(bc) \neq 0$ ). This irreducible bracketing skew injects continuous rotational asymmetry (torque) into the lower layers, compelling $S^3$ to step forward across discrete cyclic frames ( $C_n$ ).  
+   $S^7$ 上の八元数積は結合律を破る（結合子 $[a, b, c] = (ab)c - a(bc) \neq 0$ ）。この「括弧の付け替えによる位相のズレ」が下位層へ連続的な非対称トルクを注入し、 $S^3$ の歯車を離散フレームレート $C_n$ に沿って回転させ続ける原動力となる。
+
+3. **$D_4$ Triality & Golden-Ratio Folding ( $E_8 \to H_4 \oplus \phi H_4$ ) / トライアリティと黄金比折り畳み:**  
+   Through $D_4$ triality—which cyclically permutes spatial vectors ( $8_v$ ), left spinors ( $8_s$ ), and right spinors ( $8_c$ )—and the Elser–Sloane orthogonal projection, the 240 roots of $S^7$ ( $E_8$ ) fold cleanly onto two concentric 600-cells ( $H_4$ , 120 vertices each, radius ratio $\phi$ ) on $S^3$ , continuously feeding phase drive into the associative gear.  
+   空間ベクトル（ $8_v$ ）・左スピノル（ $8_s$ ）・右スピノル（ $8_c$ ）を等価に循環させる $D_4$ トライアリティとエルサー＝スローンの直交射影により、 $S^7$ （ $E_8$ ）の240ルートは $S^3$ 上の大小2つの正600胞体（ $H_4$ ・各120頂点・半径比 $\phi$ ）へと折り畳まれ、結晶歯車へ絶えず駆動パルスを供給する。
+
 
 2. **Octonionic Non-Associativity as Rotational Torque / 非結合子が生む回転トルク:**  
    On $S^7$ , multiplication violates associativity ( $[a, b, c] = (ab)c - a(bc) \neq 0$ ). This irreducible bracketing skew injects continuous rotational asymmetry (torque) into the lower layers, compelling $S^3$ to step forward across discrete cyclic frames ( $C_n$ ).  
