@@ -65,6 +65,8 @@ If reality is confined to $S^3$ and $S^2$, why does human perception experience 
    * **$S^1$ (1D Phase Fiber / Depth & Time):** Represents the cyclic phase update ($C_n$) wound orthogonally onto $S^2$. Because $S^1$ is non-trivially linked (Hopf invariant $= 1$) rather than a flat product $S^2 \times S^1$, this phase tension is rendered by perception as **spatial depth, solidity, and sequential time.**  
      **$S^1$（1次元位相ファイバー／奥行きと時間）：** $S^2$ の各点に直交して巻き付く巡回位相更新（$C_n$）を表す。単なる直積 $S^2 \times S^1$ ではなく非自明に絡み合っている（ホップ不変量 $= 1$）ため、この位相のねじれ・張力が認識上は**「奥行き・物質の固さ・時間順序」**として結像する。
 
+![Non-Spatial Ontology of Projection: S3 to S2 Hopf Geometry](s3_s2_hopf_projection_architecture.png)
+
 ---
 
 ## 4. Hypothesis: $S^2$ as the Extra Dimension Inhabited by the Observer / 仮説：観測者が座す余剰次元としての $S^2$
