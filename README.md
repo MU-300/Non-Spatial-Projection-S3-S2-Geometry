@@ -102,13 +102,15 @@ If reality is confined to $`S^7 `$ and $` S^3`$ , why do humans perceive a "thre
    Rather than extra dimensions being curled up microscopically inside 3D space,**the Hopf base sphere $`S^2 `$ itself is the extra-dimensional seat (interface) inhabited by the observer.** Because perceptual consciousness sits directly on $` S^2 `$ and integrates incoming $` S^1 `$ fibers into a 3D world-image, $` S^2`$ is invisible as an external object while functioning as the zero-seat screen that makes 3D perception possible. 
    余剰次元が3次元空間の内部に小さく丸め込まれているのではなく、**ホップ射影の底球面 $`S^2 `$ そのものが、観測者が座す余剰次元的な界面（スクリーン）である。** 観測者の意識がこの $` S^2 `$ 上に直接座し、流入する $` S^1 `$ ファイバーを統合して「3次元の世界像」へとレンダリングしているため、 $` S^2`$ 自体は外部の物体としては見えず、3次元認識を成立させる基底スクリーンとして機能する。
 
-## 補遺：直交射影におけるキラル選択と右作用セクターの次元降下（Chiral Selection under Orthogonal Projection and Dimensional Descent of the Right-Acting Sector）
+
+### 補遺： 直交射影におけるキラル選択と右作用セクターの次元降下（Chiral Selection under Orthogonal Projection and Dimensional Descent of the Right-Acting Sector）
+---
 
 ### 1. 問題設定：直交射影 $P_1 + P_2 = 1,\; P_1 P_2 = 0$ における左右の非対称性
 
 8次元格子 $E_8$（240ルート）から4次元球面 $S^3$（正600胞体 $H_4$・120頂点）、さらに観測空間である3次元・2次元球面 $S^2$ への次元降下において、次の根源的な問いが生じる。
 
->**直交射影 $P_1 + P_2 = 1,\; P_1 P_2 = 0$ によって分離された2つの4次元セクター（左作用側・右作用側）のうち、どちらが内部閉殻（$P_1$）として丸め込まれ、どちらがひずみを解放するために3次元（$S^2$）まで次元降下するのか？**
+> **直交射影 $P_1 + P_2 = 1,\; P_1 P_2 = 0$ によって分離された2つの4次元セクター（左作用側・右作用側）のうち、どちらが内部閉殻（$P_1$）として丸め込まれ、どちらがひずみを解放するために3次元（$S^2$）まで次元降下するのか？**
 
 本節では、連続空間の計量や外部パラメータを一切導入せず、**四元数の反交換則（$ij = -ji$）**、**コクセター元 $W_{\mathrm{cox}}$ の固有空間分解**、および**ホップ束（$S^1 \hookrightarrow S^3 \to S^2$）の自由度保存**のみから、**「左側（$\{5\}$・左作用側）が $P_1$ 閉殻として固定され、右側（星形 $\{5/2\}$・右作用側）が3次元まで次元降下する」**という一意な選択を数理的に確定する。
 
@@ -124,13 +126,14 @@ $$P_1 + P_2 = I_8, \qquad P_1 P_2 = 0, \qquad \mathrm{rank}(P_1) = \mathrm{rank}
 
 | 検証項目 | 左側セクター：$V_1 = P_1(\mathbb{R}^8)$（$S^3_1$） | 右側セクター：$V_2 = P_2(\mathbb{R}^8)$（$S^3_2$） |
 | :--- | :--- | :--- |
-|**固有指数（$\bmod\, 30$）** | $\{1, 11, 19, 29\} \equiv \pm 1 \pmod 5$ | $\{7, 13, 17, 23\} \equiv \pm 2 \pmod 5$ |
-|**1ステップ回転角（$R_5$）** |**$+72^\circ$（$\frac{2\pi}{5}$）**（順位相・基本周期） |**$-216^\circ \equiv +144^\circ$（$\frac{4\pi}{5}$）**（逆位相・倍角高調波） |
-|**軌道トポロジー** |**正五角形 $\{5\}$**（自己交差なし・凸閉包） |**星形正五角形 $\{5/2\}$**（5回の自己交差・折り返し） |
-|**主殻ノルム（120頂点）** | 外殻 $1 + \frac{1}{\sqrt{5}} \approx 1.4472$（安定骨格） | 内殻 $1 - \frac{1}{\sqrt{5}} \approx 0.5528$（$\tau^{-1}$ 圧縮殻） |
-|**低次元射影における性質** | 4次元空間内で無矛盾に閉じる**安定閉殻（$P_1$）** | 自己交差と圧縮応力を抱え、次元降下による解放を要する**ひずみ内包側（$P_2$）** |
+| **固有指数（$\bmod\, 30$）** | $\{1, 11, 19, 29\} \equiv \pm 1 \pmod 5$ | $\{7, 13, 17, 23\} \equiv \pm 2 \pmod 5$ |
+| **1ステップ回転角（$R_5$）** | **$+72^\circ$（$\frac{2\pi}{5}$）**（順位相・基本周期） | **$-216^\circ \equiv +144^\circ$（$\frac{4\pi}{5}$）**（逆位相・倍角高調波） |
+| **軌道トポロジー** | **正五角形 $\{5\}$**（自己交差なし・凸閉包） | **星形正五角形 $\{5/2\}$**（5回の自己交差・折り返し） |
+| **主殻ノルム（120頂点）** | 外殻 $1 + \frac{1}{\sqrt{5}} \approx 1.4472$（安定骨格） | 内殻 $1 - \frac{1}{\sqrt{5}} \approx 0.5528$（$\tau^{-1}$ 圧縮殻） |
+| **低次元射影における性質** | 4次元空間内で無矛盾に閉じる**安定閉殻（$P_1$）** | 自己交差と圧縮応力を抱え、次元降下による解放を要する**ひずみ内包側（$P_2$）** |
 
 ![E8 Orthogonal Decomposition into Pentagon {5} and Star-Pentagram {5/2} Sectors](assets/E8_P1_P2_H4_counter_rotation.png)
+*図1：直交射影 $P_1 + P_2 = I_8$ による $E_8$（240ルート）の2つの $H_4$ セクター分離。左側 $V_1$（正五角形 $\{5\}$）に対し、右側 $V_2$（星形正五角形 $\{5/2\}$）は内殻への $\tau^{-1}$ 圧縮と自己交差・逆位相折り返しを内包する。*
 
 8次元空間全体では両者は等価であるが、観測の基準骨格（$P_1$）を固定した瞬間、**ひずみ（自己交差 $\{5/2\}$・逆位相折り返し・$\tau^{-1}$ 圧縮）は右側セクター $V_2$ に集中する**。
 
@@ -140,12 +143,13 @@ $$P_1 + P_2 = I_8, \qquad P_1 P_2 = 0, \qquad \mathrm{rank}(P_1) = \mathrm{rank}
 
 各4次元セクター（単位四元数空間 $S^3 \subset \mathbb{H}$）の回転群 $SO_4$ は、左乗算 $L_l(x) = lx$（3自由度）と右乗算 $R_r(x) = xr$（3自由度）の直積（計6自由度）で構成される。単位四元数 $q(\theta) = \cos\theta + i\sin\theta$ を作用させると、直交する2平面 $\{1, i\}$ と $\{j, k\}$ の回転方向は次のように確定する。
 
-***左作用 $L_q(x) = q(\theta)x$（右ねじ等斜回転）：**
-  $\{1, i\}$ 平面で $+\theta$、$\{j, k\}$ 平面でも $ij = +k$ により**$+\theta$**（同方向・順ねじれ）で回転し、ホップファイバーに沿って自己完結する。
-***右作用 $R_q(x) = xq(\theta)$（左ねじ等斜回転）：**
-  $\{1, i\}$ 平面で $+\theta$ である一方、$\{j, k\}$ 平面では反交換則 $ji = -k$ により**$-\theta$**（逆方向・逆ねじれ）へと反転する。
+* **左作用 $L_q(x) = q(\theta)x$（右ねじ等斜回転）：**
+  $\{1, i\}$ 平面で $+\theta$、$\{j, k\}$ 平面でも $ij = +k$ により **$+\theta$**（同方向・順ねじれ）で回転し、ホップファイバーに沿って自己完結する。
+* **右作用 $R_q(x) = xq(\theta)$（左ねじ等斜回転）：**
+  $\{1, i\}$ 平面で $+\theta$ である一方、$\{j, k\}$ 平面では反交換則 $ji = -k$ により **$-\theta$**（逆方向・逆ねじれ）へと反転する。
 
 ![Left Action vs Right Action Counter-Twisting Hopf Orbits on 600-Cell](assets/H4_Left_vs_Right_Hopf_Twist.gif)
+*図2：正600胞体（120単元・$S^3$）の3次元立体射影における左作用 $q(t)x$（右巻きホップ軌道）と右作用 $xq(t)$（左巻き逆ねじれホップ軌道）の動的比較。*
 
 3次元立体射影（$S^3 \to \mathbb{R}^3$）による数値シミュレーションにおいても、$L_q$ と $R_q$ は互いに逆巻きのホップ・リンク（絡み数 $+1$ と $-1$）を描き、**右作用側が4次元内部の反交換ねじれ（逆位相成分）を担う**ことが確認された。
 
@@ -155,9 +159,9 @@ $$P_1 + P_2 = I_8, \qquad P_1 P_2 = 0, \qquad \mathrm{rank}(P_1) = \mathrm{rank}
 
 4次元（$S^3$・6自由度）から3次元空間（$\mathbb{R}^3 / S^2$・最大3自由度）へ次元降下する際、自由度の保存則から次の排他的選択が強制される。
 
-1.**両側同時降下の不可能性（自由度過剰）：**
+1. **両側同時降下の不可能性（自由度過剰）：**
    $SO_4$ の6自由度（$L_l$ の3自由度 ＋ $R_r$ の3自由度）を独立に保ったまま3次元直交群 $SO_3$（3自由度）へ埋め込むことは次元定理により不可能である。第4軸（実軸 $1$）を潰すと左乗算と右乗算の空間が衝突し、回転軸の一意性が破綻する。
-2.**片側丸め込みと右側降下の必然性（$S^1_L \hookrightarrow S^3 \to S^2$）：**
+2. **片側丸め込みと右側降下の必然性（$S^1_L \hookrightarrow S^3 \to S^2$）：**
    無矛盾な次元降下を実現する唯一の幾何学的経路は、**左側（順位相 $\{5\}$・左作用 $L_q$）を $S^1$ ファイバー（単項イデアルの閉殻位相 $P_1$）として内部に丸め込み（商空間化）、ひずみを内包した右側（星形 $\{5/2\}$・右作用 $R_r$）だけを3次元空間（$S^2$ および接空間 $\mathbb{R}^3$）へ射影解放すること**である。
 
 ---
@@ -174,15 +178,14 @@ $$P_1 + P_2 = I_8, \qquad P_1 P_2 = 0, \qquad \mathrm{rank}(P_1) = \mathrm{rank}
 Under the orthogonal projection $P_1 + P_2 = 1,\; P_1 P_2 = 0$ decomposing the 8D $E_8$ lattice (240 roots) into two orthogonal 4D $H_4$ sectors ($S^3_1 \oplus S^3_2$), we determine which sector locks as the internal closed shell ($P_1$) and which descends to 3D ($S^2 / \mathbb{R}^3$) to release geometric distortion.
 
 #### 2. Algebraic and Geometric Proof
-1.**Concentration of Distortion in the Star-Pentagram $\{5/2\}$ Sector ($V_2 = P_2\mathbb{R}^8$):**
+1. **Concentration of Distortion in the Star-Pentagram $\{5/2\}$ Sector ($V_2 = P_2\mathbb{R}^8$):**
    Decomposing the order-5 Coxeter rotation $R_5 = W_{\mathrm{cox}}^6$ separates $\mathbb{R}^8$ into two orthogonal eigen-subspaces preserving $N(P_1 x) + N(P_2 x) = 2$:
-   ***Left Sector $V_1$ ($P_1$):** Exponents $\{1, 11, 19, 29\} \equiv \pm 1 \pmod 5$, tracing a convex, non-self-intersecting**regular pentagon $\{5\}$** ($+72^\circ$/step) on the outer shell ($N = 1 + 1/\sqrt{5}$).
-   ***Right Sector $V_2$ ($P_2$):** Exponents $\{7, 13, 17, 23\} \equiv \pm 2 \pmod 5$, tracing a self-intersecting**star pentagram $\{5/2\}$** ($-216^\circ \equiv +144^\circ$/step) compressed onto the inner shell ($N = 1 - 1/\sqrt{5}$), concentrating folding and aliasing distortion.
-2.**Counter-Twisting Chirality of Left ($L_q$) vs. Right ($R_q$) Quaternion Actions:**
+   * **Left Sector $V_1$ ($P_1$):** Exponents $\{1, 11, 19, 29\} \equiv \pm 1 \pmod 5$, tracing a convex, non-self-intersecting **regular pentagon $\{5\}$** ($+72^\circ$/step) on the outer shell ($N = 1 + 1/\sqrt{5}$).
+   * **Right Sector $V_2$ ($P_2$):** Exponents $\{7, 13, 17, 23\} \equiv \pm 2 \pmod 5$, tracing a self-intersecting **star pentagram $\{5/2\}$** ($-216^\circ \equiv +144^\circ$/step) compressed onto the inner shell ($N = 1 - 1/\sqrt{5}$), concentrating folding and aliasing distortion.
+2. **Counter-Twisting Chirality of Left ($L_q$) vs. Right ($R_q$) Quaternion Actions:**
    For $q(\theta) = \cos\theta + i\sin\theta$, the anti-commutation relation $ij = -ji$ forces $L_q(x) = qx$ to rotate both $\{1, i\}$ and $\{j, k\}$ planes by $+\theta$ (right-handed Hopf twist), whereas $R_q(x) = xq$ reverses $\{j, k\}$ to $-\theta$ (left-handed counter-twist).
-3.**Dimensional Necessity of Single-Sided Descent ($S^1_L \hookrightarrow S^3 \to S^2$):**
+3. **Dimensional Necessity of Single-Sided Descent ($S^1_L \hookrightarrow S^3 \to S^2$):**
    Because $\dim SO_4 = 6 > \dim SO_3 = 3$, both left and right actions cannot independently descend to 3D without algebraic collision. Consistent projection requires folding the distortion-free left sector ($L_q$, $\{5\}$) into the internal $S^1$ fiber ($P_1$ principal ideal closure) while projecting the distortion-bearing right sector ($R_r$, $\{5/2\}$) into observable 3D space ($S^2$).
-
 ---
 
 ## Complete Architectural Summary / 全階層統合マップ
