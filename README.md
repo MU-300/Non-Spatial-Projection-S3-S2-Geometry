@@ -148,7 +148,7 @@ $$P_1 + P_2 = I_8, \qquad P_1 P_2 = 0, \qquad \mathrm{rank}(P_1) = \mathrm{rank}
 * **右作用 $R_q(x) = xq(\theta)$（左ねじ等斜回転）：**
   $\{1, i\}$ 平面で $+\theta$ である一方、$\{j, k\}$ 平面では反交換則 $ji = -k$ により **$-\theta$**（逆方向・逆ねじれ）へと反転する。
 
-![Left Action vs Right Action Counter-Twisting Hopf Orbits on 600-Cell](assets/H4_Left_vs_Right_Hopf_Twist.gif)
+![Left Action vs Right Action Counter-Twisting Hopf Orbits on 600-Cell](assets/H4_Dual_Scale_Left_Right.gif)
 *図2：正600胞体（120単元・$S^3$）の3次元立体射影における左作用 $q(t)x$（右巻きホップ軌道）と右作用 $xq(t)$（左巻き逆ねじれホップ軌道）の動的比較。*
 
 3次元立体射影（$S^3 \to \mathbb{R}^3$）による数値シミュレーションにおいても、$L_q$ と $R_q$ は互いに逆巻きのホップ・リンク（絡み数 $+1$ と $-1$）を描き、**右作用側が4次元内部の反交換ねじれ（逆位相成分）を担う**ことが確認された。
