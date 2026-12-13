@@ -9,7 +9,7 @@
 ## Abstract / 概要
 
 **[English]** 
-In this paper, we strictly eliminate naive spatial realism—the assumption that three-dimensional space ( $`\mathbb{R}^3 `$ ) or higher-dimensional spaces ( $` \mathbb{R}^8, \mathbb{R}^{11} `$ ) exist a priori as physical "containers." Within**Principal Ideal Cosmology**, primary reality consists solely of non-metric algebraic phase rotations confined to unit hyperspheres permitted by** Hurwitz's theorem**( $` S^1, S^3, S^7 `$ ). The entire architecture operates as a closed three-stage rotational pipeline: (1) embedded within the flat, curvature-zero affine matrix $` \tilde{E}_8 `$ ( $` K=0 `$ ), the unit octonion sphere $` S^7 `$ acts as the** primary drive engine**, generating rotational torque via non-associative associators ( $` [a,b,c] \neq 0 `$ ) and $` D_4 `$ triality; (2) the unit quaternion sphere $` S^3 `$ —the maximal associative sphere—acts as the** crystalline gear**, rectifying this torque into discrete cyclic steps ( $` C_n `$ ) across Hurwitz ( $` 2T `$ ) and icosian ( $` 2I `$ ) lattices; and (3) via the Hopf fibration ( $` S^1 \hookrightarrow S^3 \to S^2 `$ ), the base sphere $` S^2 `$ serves as the** observer's extra-dimensional seat (screen)**, rendering the 2D directional field interwoven with twisted 1D phase fibers ( $` S^1`$ ) as perceived 3D space.
+In this paper, we strictly eliminate naive spatial realism—the assumption that three-dimensional space ( $`\mathbb{R}^3 `$ ) or higher-dimensional spaces ( $` \mathbb{R}^8, \mathbb{R}^{11} `$ ) exist a priori as physical "containers." Within **Principal Ideal Cosmology**, primary reality consists solely of non-metric algebraic phase rotations confined to unit hyperspheres permitted by **Hurwitz's theorem** ( $` S^1, S^3, S^7 `$ ). The entire architecture operates as a closed three-stage rotational pipeline: (1) embedded within the flat, curvature-zero affine matrix $` \tilde{E}_8 `$ ( $` K=0 `$ ), the unit octonion sphere $` S^7 `$ acts as the **primary drive engine**, generating rotational torque via non-associative associators ( $` [a,b,c] \neq 0 `$ ) and $` D_4 `$ triality; (2) the unit quaternion sphere $` S^3 `$ —the maximal associative sphere—acts as the **crystalline gear**, rectifying this torque into discrete cyclic steps ( $` C_n `$ ) across Hurwitz ( $` 2T `$ ) and icosian ( $` 2I `$ ) lattices; and (3) via the Hopf fibration ( $` S^1 \hookrightarrow S^3 \to S^2 `$ ), the base sphere $` S^2 `$ serves as the **observer's extra-dimensional seat (screen)**, rendering the 2D directional field interwoven with twisted 1D phase fibers ( $` S^1`$ ) as perceived 3D space.
 
 **[日本語]** 
 本稿では、3次元空間（ $`\mathbb{R}^3 `$ ）や高次元空間（ $` \mathbb{R}^8, \mathbb{R}^{11} `$ ）があらかじめ物理的な「器」や「部屋」として実在するという**素朴な空間的実在論を完全に排除** する。**単項イデアル宇宙論** において、一次的実在とは**フルヴィッツの定理（Hurwitz's theorem）** が許す単位超球面（ $` S^1, S^3, S^7 `$ ）上に閉じ込められた非計量的な位相回転の幾何学のみである。宇宙のレンダリング機構全体は、以下の3段階の純粋球面パイプラインとして完結する。（1）曲率 $` K=0 `$ の平坦な全体包含母体であるアフィン $` \tilde{E}_8 `$ の内部で、単位八元数球面 $` S^7 `$ が**親ギヤ（駆動源）** として機能し、非結合性（結合子 $` [a,b,c] \neq 0 `$ ）と $` D_4 `$ トライアリティによって回転トルクを生み出す。（2）結合律を保つ最大の超球面である単位四元数球面 $` S^3 `$ が**結晶歯車** としてこのトルクを受け取り、フルヴィッツ単元（ $` 2T `$ ）やイコシアン単元（ $` 2I `$ ）の離散格子上で規則正しい巡回フレームレート（ $` C_n `$ ）へと整流する。（3）ホップ束（ $` S^1 \hookrightarrow S^3 \to S^2 `$ ）を通じて、底球面 $` S^2 `$ が**観測者の座す余剰次元スクリーン** として機能し、2次元の方向場（ $` S^2 `$ ）とねじれた1次元位相ファイバー（ $` S^1`$ ）の織り目を「3次元空間」として結像させる。
@@ -112,28 +112,28 @@ If reality is confined to $`S^7 `$ and $` S^3`$ , why do humans perceive a "thre
 
 > **直交射影 $P_1 + P_2 = 1,\; P_1 P_2 = 0$ によって分離された2つの4次元セクター（左作用側・右作用側）のうち、どちらが内部閉殻（$P_1$）として丸め込まれ、どちらがひずみを解放するために3次元（$S^2$）まで次元降下するのか？**
 
-本節では、連続空間の計量や外部パラメータを一切導入せず、**四元数の反交換則（$ij = -ji$）**、**コクセター元 $W_{\mathrm{cox}}$ の固有空間分解**、および**ホップ束（$S^1 \hookrightarrow S^3 \to S^2$）の自由度保存**のみから、**「左側（$\{5\}$・左作用側）が $P_1$ 閉殻として固定され、右側（星形 $\{5/2\}$・右作用側）が3次元まで次元降下する」**という一意な選択を数理的に確定する。
+本節では、連続空間の計量や外部パラメータを一切導入せず、**四元数の反交換則（ $ij = -ji$ ）**、**コクセター元 $W_{\mathrm{cox}}$ の固有空間分解**、および**ホップ束（ $S^1 \hookrightarrow S^3 \to S^2$ ）の自由度保存**のみから、 **「左側（ $\{5\} $・左作用側）が $P_1$ 閉殻として固定され、右側（星形 $\{5/2\}$ ・右作用側）が3次元まで次元降下する」** という一意な選択を数理的に確定する。
 
 ---
 
 ### 2. 検証①：8次元 $E_8$ の直交分解とひずみの集中（$\{5\}$ vs $\{5/2\}$）
 
-$E_8$ のコクセター元 $W_{\mathrm{cox}}$（位数30）の6乗として定義される位数5の純粋回転 $R_5 = W_{\mathrm{cox}}^6$ は、8次元空間 $\mathbb{R}^8$ を互いに直交する2つの4次元固有部分空間 $V_1 = P_1(\mathbb{R}^8)$ と $V_2 = P_2(\mathbb{R}^8)$ に分離する。
+ $E_8$  のコクセター元 $W_{\mathrm{cox}}$（位数30）の6乗として定義される位数5の純粋回転 $R_5 = W_{\mathrm{cox}}^6$ は、8次元空間 $\mathbb{R}^8$ を互いに直交する2つの4次元固有部分空間 $V_1 = P_1(\mathbb{R}^8)$ と $V_2 = P_2(\mathbb{R}^8)$ に分離する。
 
 $$P_1 + P_2 = I_8, \qquad P_1 P_2 = 0, \qquad \mathrm{rank}(P_1) = \mathrm{rank}(P_2) = 4$$
 
-この直交分解のもとで、$E_8$ の240個のルートベクトルは両空間上でノルム和 $N(P_1 x) + N(P_2 x) = 2$ を厳密に保ったまま、位相構造の異なる2つの正600胞体（$H_4$）へ分離する。
+この直交分解のもとで、 $E_8$ の240個のルートベクトルは両空間上でノルム和 $N(P_1 x) + N(P_2 x) = 2$ を厳密に保ったまま、位相構造の異なる2つの正600胞体（ $H_4$ ）へ分離する。
 
-| 検証項目 | 左側セクター：$V_1 = P_1(\mathbb{R}^8)$（$S^3_1$） | 右側セクター：$V_2 = P_2(\mathbb{R}^8)$（$S^3_2$） |
+| 検証項目 | 左側セクター： $V_1 = P_1(\mathbb{R}^8)$ （ $S^3_1$ ） | 右側セクター： $V_2 = P_2(\mathbb{R}^8)$ （ $S^3_2$ ） |
 | :--- | :--- | :--- |
-| **固有指数（$\bmod\, 30$）** | $\{1, 11, 19, 29\} \equiv \pm 1 \pmod 5$ | $\{7, 13, 17, 23\} \equiv \pm 2 \pmod 5$ |
-| **1ステップ回転角（$R_5$）** | **$+72^\circ$（$\frac{2\pi}{5}$）**（順位相・基本周期） | **$-216^\circ \equiv +144^\circ$（$\frac{4\pi}{5}$）**（逆位相・倍角高調波） |
+| **固有指数（ $\bmod\, 30$ ）** | $\{1, 11, 19, 29\} \equiv \pm 1 \pmod 5$ | $\{7, 13, 17, 23\} \equiv \pm 2 \pmod 5$ |
+| **1ステップ回転角（ $R_5$ ）** | **$+72^\circ$（ $\frac{2\pi}{5}$ ）**（順位相・基本周期） | **$-216^\circ \equiv +144^\circ$（ $\frac{4\pi}{5}$ ）**（逆位相・倍角高調波） |
 | **軌道トポロジー** | **正五角形 $\{5\}$**（自己交差なし・凸閉包） | **星形正五角形 $\{5/2\}$**（5回の自己交差・折り返し） |
-| **主殻ノルム（120頂点）** | 外殻 $1 + \frac{1}{\sqrt{5}} \approx 1.4472$（安定骨格） | 内殻 $1 - \frac{1}{\sqrt{5}} \approx 0.5528$（$\tau^{-1}$ 圧縮殻） |
-| **低次元射影における性質** | 4次元空間内で無矛盾に閉じる**安定閉殻（$P_1$）** | 自己交差と圧縮応力を抱え、次元降下による解放を要する**ひずみ内包側（$P_2$）** |
+| **主殻ノルム（120頂点）** | 外殻 $1 + \frac{1}{\sqrt{5}} \approx 1.4472$（安定骨格） | 内殻 $1 - \frac{1}{\sqrt{5}} \approx 0.5528$（ $\tau^{-1}$  圧縮殻） |
+| **低次元射影における性質** | 4次元空間内で無矛盾に閉じる**安定閉殻（ $P_1$ ）** | 自己交差と圧縮応力を抱え、次元降下による解放を要する**ひずみ内包側（ $P_2$ ）** |
 
 ![E8 Orthogonal Decomposition into Pentagon {5} and Star-Pentagram {5/2} Sectors](assets/E8_P1_P2_H4_counter_rotation.png)
-*図1：直交射影 $P_1 + P_2 = I_8$ による $E_8$（240ルート）の2つの $H_4$ セクター分離。左側 $V_1$（正五角形 $\{5\}$）に対し、右側 $V_2$（星形正五角形 $\{5/2\}$）は内殻への $\tau^{-1}$ 圧縮と自己交差・逆位相折り返しを内包する。*
+ 図1：直交射影  $P_1 + P_2 = I_8$  による  $E_8$ （240ルート）の2つの  $H_4$  セクター分離。左側  $V_1$ （正五角形  $\{5\}$ ）に対し、右側  $V_2$ （星形正五角形  $\{5/2\}$ ）は内殻への $\tau^{-1}$ 圧縮と自己交差・逆位相折り返しを内包する。*
 
 8次元空間全体では両者は等価であるが、観測の基準骨格（$P_1$）を固定した瞬間、**ひずみ（自己交差 $\{5/2\}$・逆位相折り返し・$\tau^{-1}$ 圧縮）は右側セクター $V_2$ に集中する**。
 
@@ -149,26 +149,26 @@ $$P_1 + P_2 = I_8, \qquad P_1 P_2 = 0, \qquad \mathrm{rank}(P_1) = \mathrm{rank}
   $\{1, i\}$ 平面で $+\theta$ である一方、$\{j, k\}$ 平面では反交換則 $ji = -k$ により **$-\theta$**（逆方向・逆ねじれ）へと反転する。
 
 ![Left Action vs Right Action Counter-Twisting Hopf Orbits on 600-Cell](assets/H4_Dual_Scale_Left_Right.gif)
-*図2：正600胞体（120単元・$S^3$）の3次元立体射影における左作用 $q(t)x$（右巻きホップ軌道）と右作用 $xq(t)$（左巻き逆ねじれホップ軌道）の動的比較。*
+図2：正600胞体（120単元・ $S^3$ ）の3次元立体射影における左作用  $q(t)x$ （右巻きホップ軌道）と右作用  $xq(t)$ （左巻き逆ねじれホップ軌道）の動的比較。*
 
-3次元立体射影（$S^3 \to \mathbb{R}^3$）による数値シミュレーションにおいても、$L_q$ と $R_q$ は互いに逆巻きのホップ・リンク（絡み数 $+1$ と $-1$）を描き、**右作用側が4次元内部の反交換ねじれ（逆位相成分）を担う**ことが確認された。
+3次元立体射影（ $S^3 \to \mathbb{R}^3$ ）による数値シミュレーションにおいても、$L_q$ と $R_q$ は互いに逆巻きのホップ・リンク（絡み数  $+1$ と $-1$ ）を描き、**右作用側が4次元内部の反交換ねじれ（逆位相成分）を担う**ことが確認された。
 
 ---
 
 ### 4. 検証③：なぜ「両方の次元降下」は不可能であり、「右側のみ」が3次元へ降りるのか
 
-4次元（$S^3$・6自由度）から3次元空間（$\mathbb{R}^3 / S^2$・最大3自由度）へ次元降下する際、自由度の保存則から次の排他的選択が強制される。
+4次元（ $S^3$ ・6自由度）から3次元空間（ $\mathbb{R}^3 / S^2$ ・最大3自由度）へ次元降下する際、自由度の保存則から次の排他的選択が強制される。
 
 1. **両側同時降下の不可能性（自由度過剰）：**
-   $SO_4$ の6自由度（$L_l$ の3自由度 ＋ $R_r$ の3自由度）を独立に保ったまま3次元直交群 $SO_3$（3自由度）へ埋め込むことは次元定理により不可能である。第4軸（実軸 $1$）を潰すと左乗算と右乗算の空間が衝突し、回転軸の一意性が破綻する。
-2. **片側丸め込みと右側降下の必然性（$S^1_L \hookrightarrow S^3 \to S^2$）：**
-   無矛盾な次元降下を実現する唯一の幾何学的経路は、**左側（順位相 $\{5\}$・左作用 $L_q$）を $S^1$ ファイバー（単項イデアルの閉殻位相 $P_1$）として内部に丸め込み（商空間化）、ひずみを内包した右側（星形 $\{5/2\}$・右作用 $R_r$）だけを3次元空間（$S^2$ および接空間 $\mathbb{R}^3$）へ射影解放すること**である。
+   $SO_4$ の6自由度（ $L_l$  の3自由度 ＋  $R_r$  の3自由度）を独立に保ったまま3次元直交群 $SO_3$（3自由度）へ埋め込むことは次元定理により不可能である。第4軸（実軸 $1$）を潰すと左乗算と右乗算の空間が衝突し、回転軸の一意性が破綻する。
+2. **片側丸め込みと右側降下の必然性（ $S^1_L \hookrightarrow S^3 \to S^2$ ）：**
+   無矛盾な次元降下を実現する唯一の幾何学的経路は、**左側（順位相  $\{5\}$・左作用  $L_q$ ）を $S^1$ ファイバー（単項イデアルの閉殻位相  $P_1$ ）として内部に丸め込み（商空間化）、ひずみを内包した右側（星形  $\{5/2\}$ ・右作用  $R_r$ ）だけを3次元空間（ $S^2$  および接空間  $\mathbb{R}^3$ ）へ射影解放すること**である。
 
 ---
 
 ### 5. 検証まとめ（3段階次元降下チェーンの確定）
 
-以上の検証により、`Non-Spatial-Projection-S3-S2-Geometry` における $S^7(E_8) \to S^3(H_4) \to S^2$ の次元降下は、左右対称な任意選択ではなく、**「左側（$P_1$・$\{5\}$）による閉殻ロック」と「右側（$P_2$・星形 $\{5/2\}$）の3次元展開によるひずみ解放」**という一意なカイラル選択によって駆動されていることが確定した。
+以上の検証により、`Non-Spatial-Projection-S3-S2-Geometry` における $S^7(E_8) \to S^3(H_4) \to S^2$ の次元降下は、左右対称な任意選択ではなく、 **「左側（ $P_1$・$\{5\}$ ）による閉殻ロック」と「右側（$P_2$・星形 $\{5/2\}$）の3次元展開によるひずみ解放」** という一意なカイラル選択によって駆動されていることが確定した。
 
 ---
 
