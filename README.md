@@ -144,9 +144,9 @@ $$P_1 + P_2 = I_8, \qquad P_1 P_2 = 0, \qquad \mathrm{rank}(P_1) = \mathrm{rank}
 各4次元セクター（単位四元数空間 $S^3 \subset \mathbb{H}$）の回転群 $SO_4$ は、左乗算 $L_l(x) = lx$（3自由度）と右乗算 $R_r(x) = xr$（3自由度）の直積（計6自由度）で構成される。単位四元数 $q(\theta) = \cos\theta + i\sin\theta$ を作用させると、直交する2平面 $\{1, i\}$ と $\{j, k\}$ の回転方向は次のように確定する。
 
 * **左作用 $L_q(x) = q(\theta)x$（右ねじ等斜回転）：**
-  $\{1, i\}$ 平面で $+\theta$、$\{j, k\}$ 平面でも $ij = +k$ により **$+\theta$**（同方向・順ねじれ）で回転し、ホップファイバーに沿って自己完結する。
+  $\{1, i\}$ 平面で $+\theta$、 $\{j, k\}$  平面でも $ij = +k$ により **$+\theta$**（同方向・順ねじれ）で回転し、ホップファイバーに沿って自己完結する。
 * **右作用 $R_q(x) = xq(\theta)$（左ねじ等斜回転）：**
-  $\{1, i\}$ 平面で $+\theta$ である一方、$\{j, k\}$ 平面では反交換則 $ji = -k$ により **$-\theta$**（逆方向・逆ねじれ）へと反転する。
+  $\{1, i\}$ 平面で $+\theta$ である一方、 $\{j, k\}$  平面では反交換則 $ji = -k$ により **$-\theta$**（逆方向・逆ねじれ）へと反転する。
 
 ![Left Action vs Right Action Counter-Twisting Hopf Orbits on 600-Cell](assets/H4_Dual_Scale_Left_Right.gif)
 図2：正600胞体（120単元・ $S^3$ ）の3次元立体射影における左作用  $q(t)x$ （右巻きホップ軌道）と右作用  $xq(t)$ （左巻き逆ねじれホップ軌道）の動的比較。*
@@ -192,7 +192,7 @@ Under the orthogonal projection $P_1 + P_2 = 1,\; P_1 P_2 = 0$ decomposing the 8
 
 | Layer / 階層 | Sphere / Lattice | Curvature & Algebra / 曲率と代数 | Structural Role / システムにおける役割 |
 | :--- | :--- | :--- | :--- |
-|**Layer 0: Matrix** <br>全体包含母体 |**Affine** $`\tilde{E}_8`$ ( $` T^8 `$ ) | $` K = 0`$ (Flat, frictionless)<br>Infinite octonionic lattice |**Universal Reservoir:**Encompasses all 4D/8D symmetries without collapse or divergence.<br>**無摩擦の母体の海:** 収縮も発散もせず、全対称性を漏れなく内包する臨界プラットフォーム。 |
+|**Layer 0: Matrix** <br>全体包含母体 |**Affine** $`\tilde{E}_8`$ ( $` T^8 `$ ) | $` K = 0`$ (Flat, frictionless)<br>Infinite octonionic lattice | **Universal Reservoir:** Encompasses all 4D/8D symmetries without collapse or divergence.<br>**無摩擦の母体の海:** 収縮も発散もせず、全対称性を漏れなく内包する臨界プラットフォーム。 |
 |**Layer 1: Drive Source** <br>親ギヤ（駆動源） | $`S^7 `$ (Unit Octonions $` \mathbb{O} `$ ) | $` K > 0 `$ , Non-associative<br>$` E_8 `$ (240 roots), $` D_4 `$ triality |**Primary Engine:** Associator skew ( $` [a,b,c]\neq 0 `$ ) generates rotational torque driving $` S^3`$ .<br>**駆動エンジン:** 非結合性のズレ（結合子）とトライアリティにより回転トルクを生み出す。 |
 |**Layer 2: Crystalline Gear** <br>結晶歯車（射影元） | $`S^3 `$ (Unit Quaternions $` \mathbb{H} `$ ) | $` K > 0 `$ , Maximal associative<br>24-cell ( $` 2T `$ ), 600-cell ( $` 2I `$ ) |**Execution Gear:** Rectifies $` S^7 `$ torque into discrete cyclic frame steps ( $` C_n `$ ).<br>**整流・実行機構:** $` S^7 `$ のトルクを結合律の保たれた離散クロック $` C_n`$ へと整流する。 |
 |**Layer 3: Observer's Seat** <br>観測者の座（スクリーン） | $`S^2 `$ (Hopf Base Sphere) | 2D screen + wound $` S^1 `$ fiber<br>$` \mathrm{SO}(3) `$ quotient ( $` A_4 = T_{12} `$ ) |**Extra-Dimensional Interface:** Receives $` S^1 `$ fibers and renders the $` 2+1=3\mathrm{D} `$ illusion.<br>**余剰次元スクリーン:** $` S^1 `$ 位相ファイバーを受け止め、 $` 2+1=3`$ 次元空間として結像させる。 |
