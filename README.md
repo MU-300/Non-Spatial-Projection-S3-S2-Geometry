@@ -93,13 +93,13 @@ If reality is confined to $`S^7 `$ and $` S^3`$ , why do humans perceive a "thre
 2.**Hopf Fibration Decomposition ( $`2 + 1 = 3 `$ Degrees of Freedom) / ホップ束による $` 2 + 1 = 3`$ の創発:** 
    Under the Hopf map $`\pi: S^3 \to S^2 `$ , $` S^3 `$ decomposes locally into a**2D base sphere ( $` S^2 `$ )** and a**1D circular fiber ( $` S^1`$ )** twisted over every point: 
    ホップ写像 $`\pi: S^3 \to S^2 `$ によって、 $` S^3 `$ は「2次元の底球面（ $` S^2 `$ ）」と「各点にねじれて巻き付く1次元の円環ファイバー（ $` S^1`$ ）」へと分解される。
-   * $`S^2`$**(2D Directional Screen):** The full celestial field of directions surrounding the observer's zero-seat (width and height). 
-      $`S^2`$**（2次元方向スクリーン）：** 観測者のゼロ座を取り囲む全方向の視野（縦と横の広がり）。
-   * $`S^1 `$**(1D Phase Fiber / Depth & Time):** The cyclic phase clock ( $` C_n `$ ) wound non-trivially onto $` S^2 `$ (Hopf invariant $` = 1`$ ). Perception renders this topological linking tension as**spatial depth, material solidity, and sequential time.** 
-      $`S^1 `$**（1次元位相ファイバー／奥行きと時間）：** $` S^2 `$ 上にホップ不変量 $` 1 `$ で非自明に絡みつく巡回位相クロック（ $` C_n`$ ）。この位相のねじれと張力が、認識上は**「奥行き・物質の固さ・時間順序」** として結像する。
+   * $`S^2`$ **(2D Directional Screen):** The full celestial field of directions surrounding the observer's zero-seat (width and height). 
+      $`S^2`$ **（2次元方向スクリーン）：**  観測者のゼロ座を取り囲む全方向の視野（縦と横の広がり）。
+   * $`S^1 `$**(1D Phase Fiber / Depth & Time):** The cyclic phase clock ( $` C_n `$ ) wound non-trivially onto $` S^2 `$ (Hopf invariant $` = 1`$ ). Perception renders this topological linking tension as **spatial depth, material solidity, and sequential time.** 
+      $`S^1 `$ **（1次元位相ファイバー／奥行きと時間）：**  $` S^2 `$ 上にホップ不変量 $` 1 `$ で非自明に絡みつく巡回位相クロック（ $` C_n`$ ）。この位相のねじれと張力が、認識上は **「奥行き・物質の固さ・時間順序」** として結像する。
 
 3.**Hypothesis: $`S^2 `$ as the Extra-Dimensional Seat of the Observer / 仮説：観測者が座す余剰次元としての $` S^2`$ :** 
-   Rather than extra dimensions being curled up microscopically inside 3D space,**the Hopf base sphere $`S^2 `$ itself is the extra-dimensional seat (interface) inhabited by the observer.** Because perceptual consciousness sits directly on $` S^2 `$ and integrates incoming $` S^1 `$ fibers into a 3D world-image, $` S^2`$ is invisible as an external object while functioning as the zero-seat screen that makes 3D perception possible. 
+   Rather than extra dimensions being curled up microscopically inside 3D space, **the Hopf base sphere $`S^2 `$ itself is the extra-dimensional seat (interface) inhabited by the observer.** Because perceptual consciousness sits directly on $` S^2 `$ and integrates incoming $` S^1 `$ fibers into a 3D world-image, $` S^2`$ is invisible as an external object while functioning as the zero-seat screen that makes 3D perception possible. 
    余剰次元が3次元空間の内部に小さく丸め込まれているのではなく、**ホップ射影の底球面 $`S^2 `$ そのものが、観測者が座す余剰次元的な界面（スクリーン）である。** 観測者の意識がこの $` S^2 `$ 上に直接座し、流入する $` S^1 `$ ファイバーを統合して「3次元の世界像」へとレンダリングしているため、 $` S^2`$ 自体は外部の物体としては見えず、3次元認識を成立させる基底スクリーンとして機能する。
 
 
@@ -110,7 +110,7 @@ If reality is confined to $`S^7 `$ and $` S^3`$ , why do humans perceive a "thre
 
 8次元格子 $E_8$（240ルート）から4次元球面 $S^3$（正600胞体 $H_4$・120頂点）、さらに観測空間である3次元・2次元球面 $S^2$ への次元降下において、次の根源的な問いが生じる。
 
-> **直交射影 $P_1 + P_2 = 1,\; P_1 P_2 = 0$ によって分離された2つの4次元セクター（左作用側・右作用側）のうち、どちらが内部閉殻（$P_1$）として丸め込まれ、どちらがひずみを解放するために3次元（$S^2$）まで次元降下するのか？**
+> **直交射影 $P_1 + P_2 = 1,\; P_1 P_2 = 0$ によって分離された2つの4次元セクター（左作用側・右作用側）のうち、どちらが内部閉殻（ $P_1$ ）として丸め込まれ、どちらがひずみを解放するために3次元（ $S^2$ ）まで次元降下するのか？**
 
 本節では、連続空間の計量や外部パラメータを一切導入せず、**四元数の反交換則（ $ij = -ji$ ）**、**コクセター元 $W_{\mathrm{cox}}$ の固有空間分解**、および**ホップ束（ $S^1 \hookrightarrow S^3 \to S^2$ ）の自由度保存**のみから、 **「左側（ $\{5\} $・左作用側）が $P_1$ 閉殻として固定され、右側（星形 $\{5/2\}$ ・右作用側）が3次元まで次元降下する」** という一意な選択を数理的に確定する。
 
