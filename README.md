@@ -18,6 +18,10 @@ In this paper, we strictly eliminate naive spatial realism—the assumption that
 
 ![Non-Spatial Ontology of Projection: S7 to S3 to S2 Pipeline](s7_s3_s2_projection_pipeline.png)
 
+> **Note on Simulation Visualization / シミュレーション描画に関する注記:**
+> While the foundational frame rate $C_n$ in this theory is strictly defined as a discrete cyclic step, the visual simulations and animations in this repository interpolate trajectories continuously for visual clarity and intuitive comprehension of the phase geometry.
+> 本理論における基準フレームレート $C_n$ は本質的に離散的な巡回ステップ（位相跳躍）として定義されていますが、本リポジトリ内の視覚シミュレーションおよびアニメーションでは、位相幾何学的な軌道構造を直感的に把握しやすくするため、描画上は連続軌道として補間表示しています。
+
 ---
 ## 1. Eliminating Naive Spatial Realism & Hurwitz Closure / 空間的実在の排除とフルヴィッツの閉包
 
